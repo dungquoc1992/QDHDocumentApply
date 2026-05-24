@@ -1,0 +1,6 @@
+{
+  "name": "Quốc Dũng Home Document Engine",
+  "description": "Hệ thống quản lý khách hàng, nhập liệu bảng tính chuyên nghiệp và tự động xuất Hợp đồng, Báo giá, Nghiệm thu dạng PDF/Word dành cho Quốc Dũng Home.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
